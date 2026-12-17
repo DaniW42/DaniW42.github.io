@@ -1,0 +1,5 @@
+<!doctype html><meta charset=utf-8><meta name=robots content=noindex><title>OAuth callback</title>
+<style>body{font-family:system-ui;max-width:40em;margin:3em auto;padding:0 1em}code{word-break:break-all;background:#eee;padding:.2em}</style>
+<h1>Login abgeschlossen</h1><p>Code (gilt nur wenige Minuten, nur zusammen mit dem Client Secret nutzbar):</p>
+<p><code id=c>–</code></p>
+<script>const p=new URLSearchParams(location.search);document.getElementById('c').textContent=p.get('code')||p.get('error_description')||p.get('error')||'kein Code';</script>
